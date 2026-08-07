@@ -1,0 +1,56 @@
+{
+  "Data": [
+    {
+      "Result": [
+        {
+          "title": "기생충",
+          "genre": "드라마,스릴러",
+          "nation": "한국",
+          "repRlsDate": "20190911",
+          "runtime": "132",
+          "rating": "15세이상관람가"
+        },
+        {
+          "title": "오징어 게임",
+          "genre": "드라마,스릴러",
+          "nation": "한국",
+          "repRlsDate": "20210917",
+          "runtime": "60",
+          "rating": "15세이상관람가"
+        },
+        {
+          "title": "인터스텔라",
+          "genre": "SF,드라마",
+          "nation": "미국",
+          "repRlsDate": "20141106",
+          "runtime": "169",
+          "rating": "12세이상관람가"
+        },
+        {
+          "title": "매트릭스",
+          "genre": "SF,액션",
+          "nation": "미국",
+          "repRlsDate": "19990331",
+          "runtime": "136",
+          "rating": "15세이상관람가"
+        },
+        {
+          "title": "아바타",
+          "genre": "SF,모험",
+          "nation": "미국",
+          "repRlsDate": "20091217",
+          "runtime": "162",
+          "rating": "12세이상관람가"
+        },
+        {
+          "title": "Parasite",
+          "genre": "Drama,Thriller",
+          "nation": "South Korea",
+          "repRlsDate": "20190911",
+          "runtime": "132",
+          "rating": "R"
+        }
+      ]
+    }
+  ]
+}
